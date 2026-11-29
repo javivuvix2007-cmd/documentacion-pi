@@ -1,0 +1,6 @@
+site_name: Documentacion PI
+theme:
+  name: material
+nav:
+  - Inicio: index.md
+  - Caracterizacion: 02 - caracterizacion.md
